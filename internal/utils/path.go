@@ -14,6 +14,22 @@ import (
 // TODO : function to check for folders existance
 // TODO : function to get each path to our folders eg objects , branches etc
 
+func Join(elem ...string) string {
+	return filepath.Join(elem...)
+}
+
+func FromSlash(path string) string {
+	return filepath.FromSlash(path)
+}
+
+func Dir(path string) string {
+	return filepath.Dir(path)
+}
+
+func Separator() string {
+	return string(filepath.Separator)
+}
+
 func RepoDir() string {
 	return ".mygit"
 }

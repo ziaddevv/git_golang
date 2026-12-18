@@ -11,6 +11,10 @@ func Exists(path string) bool {
 	return err == nil
 }
 
+func IsNotExist(err error) bool {
+	return os.IsNotExist(err)
+}
+
 func ObjectExists(hash string) bool {
 	objPath, err := ObjectPath(hash)
 	if err != nil {
